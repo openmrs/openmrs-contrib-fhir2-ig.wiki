@@ -1,4 +1,3 @@
-# Fhir Implementation Guide Wiki
 ### Steps on how to contribute to the project 
 1. Install SushiTo install Sushi: <br/>
    First, install Node.js LTS from https://nodejs.org/en/download/
